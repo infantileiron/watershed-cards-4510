@@ -1,0 +1,12 @@
+{
+  "command": "edit-card",
+  "payload": {
+    "id": "reed-east",
+    "patch": {
+      "terms": [
+        "fish"
+      ]
+    }
+  },
+  "expected_generation": 1
+}
